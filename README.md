@@ -44,10 +44,10 @@ Paste any code, click Analyze, and get instant AI-powered insights across all fo
    npm install
 ```
 
-3. Add your Groq API key in `backend/index.js`
+3. Create a `.env` file inside the `backend` folder and add the following
 
-```javascript
-   process.env.GROQ_API_KEY = "your_groq_api_key_here";
+```
+   GROQ_API_KEY=your_groq_api_key_here
 ```
 
 4. Start Backend
