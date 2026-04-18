@@ -65,4 +65,4 @@ Paste any code, click Analyze, and get instant AI-powered insights across all fo
    serve -s build
 ```
 
-6. Open your browser and go to
+6. Open your browser and go to http://localhost:3000
